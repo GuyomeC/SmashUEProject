@@ -11,7 +11,6 @@ ASmashCaracter::ASmashCaracter()
 
 }
 
-//boo
 // Called when the game starts or when spawned
 void ASmashCaracter::BeginPlay()
 {
